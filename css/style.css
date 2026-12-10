@@ -1,7 +1,7 @@
 #wrapper{
     padding-left: 9vh;
-    grid-template-columns: 20% 1fr 10%;
-    grid-template-rows: 0.4fr 0.3fr 2fr 2fr 1fr;
+    grid-template-columns: 20% 1fr;
+    grid-template-rows: 0.4fr 10vh 1fr 1.1fr 1fr;
     display: grid;
     height: 300vh;
     width:180vh;
@@ -14,6 +14,22 @@
     'as st'
     'ft ft';
 }
+#levels{
+    padding-left: 9vh;
+    grid-template-columns:  1fr 10%;
+    grid-template-rows: 0.4fr 0.3fr 2fr;
+    display: grid;
+    height: 180vh;
+    width:180vh;
+    gap: 1rem;
+    background-color: black;
+    grid-template-areas:
+    'hd hd'
+    'nv nv'
+    'mn mn';
+}
+
+
 *{
     box-sizing:border-box;
     padding: 0;
@@ -52,13 +68,19 @@ nav a {
     border:5px solid rgba(65, 139, 99, 1);
     
 }nav a:hover{
-    color: whitesmoke;
- }
+    color: rgba(34, 34, 34, 1);
+    background-color: rgba(65, 139, 99, 1);
+}
 aside{
+    background-image:url(/img/be36db55-e95f-4c05-ba94-b3a9d8b85564.png) ;
+    background-size: contain;
+    
+    background-repeat: repeat;
     grid-area: as;
     background-color: grey;
 }
 main{
+    display: flex;
     grid-area: mn;
     background-color: rgba(65, 139, 99, 1);
 }
@@ -90,8 +112,33 @@ section{
 }
 
 .car-1{
-    background-image:url();
+    background-image:url(/img/0052-RP_00549.jpg);
 
+}
+.car-2{
+    background-image: url(/img/0198-RP_02653.jpg);
+}
+
+.level-intermediate{
+    background-image: url(/img/images\ \(1\).jpg);
+}
+.level-intermediate2{
+    background-image: url(/img/images\ \(2\).jpg);
+}
+.levels-advanced{
+    background-image: url(/img/images\ \(3\).jpg);
+}
+.levels-advanced2{
+    background-image: url(/img/images\ \(5\).jpg);
+}
+.levels-pro{
+    background-image: url(/img/images\ \(4\).jpg);
+}
+.levels-pro2{
+    background-image: url(/img/0198-RP_02653.jpg);
+}
+.bossman{
+    background-image: url(/img/360_F_679638564_Kpxu8Er27jjM1gMr9JZuO7VbKOUMwsex.jpg);
 }
 .card p{
     padding: 10px;
@@ -112,4 +159,8 @@ footer{
 }
 body{
     background-color: black;
+}
+#img{
+   width: 200px;
+   height: 400px;
 }
